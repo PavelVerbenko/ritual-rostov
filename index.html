@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#fbfaf6">
     <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="images/favicon/apple-touch-icon.png">
   <title>Ритуал Тихий Дон — ритуальные услуги в Ростове-на-Дону | Круглосуточно</title>
   <meta name="description" content="Ритуальная служба «Ритуал Тихий Дон» в Ростове-на-Дону: похороны под ключ, отпевание, памятники, оградки, уход за могилой. Круглосуточно, выезд агента за час. Тел. +7 (909) 411-83-71">
   <meta name="keywords" content="ритуальные услуги Ростов-на-Дону, похороны Ростов, памятники, оградки, отпевание, уход за могилой">
@@ -48,11 +50,17 @@
         <div class="owner">Владелец: Марина</div>
       </div>
 
-      <nav class="main-nav" aria-label="Основное меню">
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+  <span></span><span></span><span></span>
+</button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Основное меню">
         <a href="#pohorony">Похороны</a>
         <a href="#otpevanie">Отпевание</a>
         <a href="#pamyatniki">Памятники</a>
         <a href="venki.html">Венки</a>
+        <a href="kresty.html">Кресты</a>
+        <a href="groby.html">Гробы</a>
         <a href="#ogradki">Оградки</a>
         <a href="#uhod">Уход</a>
         <a href="#faq">Вопросы</a>
@@ -99,14 +107,11 @@
           <li>Выезд агента на дом в течение часа, круглосуточно</li>
           <li>Захоронение на любом кладбище Ростова-на-Дону и области</li>
           <li>Кремация и отправка груза 200</li>
-          <li>Транспорт: Mercedes Sprinter 2012 года выпуска</li>
+          <li>Транспорт: Mercedes</li>
         </ul>
         <p class="price">Стоимость — точную сумму назовём после выезда агента или по телефону примерную.</p>
         <a class="card-btn" href="tel:+79094118371">Заказать похороны</a>
-        <figure class="service-image">
-          <img alt="Организация похорон: гроб с цветами" loading="lazy" src="images/organizaciya-pohoron.jpg"
-               onerror="this.closest('figure').classList.add('img-missing')">
-        </figure>
+        <a class="card-btn" href="groby.html">Посмотреть гробы</a>
       </section>
 
       <section id="otpevanie" class="card reveal">
@@ -131,6 +136,7 @@
         </ul>
         <p class="price">Памятники - по договоренности.</p>
         <a class="card-btn" href="tel:+79094118371">Заказать памятник</a>
+        <a class="card-btn" href="kresty.html">Посмотреть кресты</a>
         <figure class="service-image">
           <img alt="Варианты гранитных памятников" loading="lazy" src="images/izgotovlenie-pamyatnikov.jpg"
                onerror="this.closest('figure').classList.add('img-missing')">
